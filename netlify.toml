@@ -7,6 +7,12 @@
   to = "/thanks.html"
   status = 200
 
+[[redirects]]
+  from = "/schedule"
+  to = "https://rayvilleenterprises.as.me/schedule/15d3b1d2/?categories[]=INSPECTIONS"
+  status = 302
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
